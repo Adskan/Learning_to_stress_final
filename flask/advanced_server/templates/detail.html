@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}{{ item.name }} · Flask Sample{% endblock %}
+{% block content %}
+  <h1>{{ item.name }}</h1>
+  <p class="muted">$ {{ '%.2f'|format(item.price) }}</p>
+  <p>{{ item.description or 'No description' }}</p>
+  <p><a href="{{ url_for('items') }}">← Back to items</a></p>
+{% endblock %}

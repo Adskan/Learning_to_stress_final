@@ -1,0 +1,20 @@
+:root{--fg:#222;--bg:#fff;--muted:#666;--brand:#0b6;--err:#b00;--ok:#0a4}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg)}
+.nav{display:flex;gap:16px;padding:12px 16px;background:#f6f6f6;border-bottom:1px solid #e9e9e9}
+.nav a{text-decoration:none;color:var(--fg)}
+.container{max-width:800px;margin:24px auto;padding:0 16px}
+.list{list-style:none;padding:0;margin:16px 0}
+.list li{padding:8px 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center}
+.muted{color:var(--muted)}
+.btn{display:inline-block;background:var(--brand);color:#fff;padding:8px 12px;border-radius:6px;text-decoration:none}
+.search{display:flex;gap:8px;margin:8px 0}
+.search input{flex:1;padding:8px}
+.search .clear{align-self:center}
+.form{display:grid;gap:12px;max-width:520px}
+.form label{display:grid;gap:4px}
+.form input,.form textarea{padding:8px;border:1px solid #ddd;border-radius:6px}
+.actions{display:flex;gap:8px}
+.flash{list-style:none;padding:0;margin:12px 0}
+.flash li{padding:8px;border-radius:6px}
+.flash .error{background:#fee;border:1px solid #fbb}
+.flash .success{background:#efe;border:1px solid #bdb}

@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}{{ name }} · Flask Sample{% endblock %}
+{% block content %}
+  <h1>Category: {{ name }}</h1>
+  {% if items %}
+    <ul class="list">
+      {% for it in items %}
+        <li>
+          <a href="{{ url_for('item_detail', item_id=it.id) }}">{{ it.name }}</a>
+          <span class="muted">$ {{ '%.2f'|format(it.price) }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="muted">No items in this category.</p>
+  {% endif %}
+  <p><a href="{{ url_for('categories') }}">← Back to categories</a></p>
+{% endblock %}

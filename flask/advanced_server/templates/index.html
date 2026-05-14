@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}Home · Flask Sample{% endblock %}
+{% block content %}
+  <h1>Welcome</h1>
+  <p>Total items: <strong>{{ total }}</strong></p>
+
+  <h2>Recent</h2>
+  {% if recent %}
+    <ul class="list">
+      {% for it in recent %}
+        <li>
+          <a href="{{ url_for('item_detail', item_id=it.id) }}">{{ it.name }}</a>
+          <span class="muted">$ {{ '%.2f'|format(it.price) }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="muted">No items yet.</p>
+  {% endif %}
+
+  <p><a class="btn" href="{{ url_for('items') }}">Browse all items →</a></p>
+{% endblock %}

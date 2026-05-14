@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %}Stats · Flask Sample{% endblock %}
+{% block content %}
+  <h1>Stats</h1>
+  <ul class="list">
+    <li>Total items: <strong>{{ total }}</strong></li>
+    <li>Average price: <strong>$ {{ '%.2f'|format(avg_price) }}</strong></li>
+  </ul>
+
+  <h2>By Category</h2>
+  {% if by_category %}
+    <ul class="list">
+      {% for cat, count in by_category %}
+        <li>
+          {% if cat %}
+            <a href="{{ url_for('category_view', name=cat) }}">{{ cat }}</a>
+          {% else %}
+            <span>Uncategorized</span>
+          {% endif %}
+          <span class="muted">{{ count }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="muted">No categories.</p>
+  {% endif %}
+{% endblock %}

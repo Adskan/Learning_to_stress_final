@@ -1,0 +1,23 @@
+# Core RL stack
+gymnasium>=0.28.0
+numpy>=1.21.0
+stable-baselines3>=2.0.0
+torch>=2.0.0
+
+
+# Networking / web utilities
+scapy>=2.4.0
+flask>=2.0.0
+flask-sqlalchemy>=3.0.0
+sqlalchemy>=2.0.0
+requests>=2.25.0
+inotify>=0.2.10
+
+
+
+# Exploratory experiments before finalizing scope
+kagglehub>=0.4.1
+
+# Plotting / analysis helpers
+matplotlib>=3.7.0
+scikit-learn>=1.3.0

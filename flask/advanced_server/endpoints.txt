@@ -1,0 +1,14 @@
+/
+/items
+/items?q=usb
+/categories
+/category/Electronics
+/category/Office
+/category/Kitchen
+/category/Home
+/category/Accessories
+/stats
+/about
+/api
+/api/items
+/healthz

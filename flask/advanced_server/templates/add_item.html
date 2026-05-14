@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}Add Item · Flask Sample{% endblock %}
+{% block content %}
+  <h1>Add Item</h1>
+  <form method="post" class="form">
+    <label>
+      <span>Name</span>
+      <input type="text" name="name" value="{{ name or '' }}" required />
+    </label>
+    <label>
+      <span>Description</span>
+      <textarea name="description" rows="4">{{ description or '' }}</textarea>
+    </label>
+    <label>
+      <span>Price</span>
+      <input type="number" name="price" min="0" step="0.01" value="{{ price or '0.00' }}" />
+    </label>
+    <div class="actions">
+      <button type="submit">Save</button>
+      <a href="{{ url_for('items') }}">Cancel</a>
+    </div>
+  </form>
+{% endblock %}
